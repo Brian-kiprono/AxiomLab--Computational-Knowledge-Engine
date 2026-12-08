@@ -1,0 +1,6 @@
+{
+  "name": "AxiomLab",
+  "description": "An original computational knowledge engine for mathematics, calculus, linear algebra, statistics, unit conversions, scientific computing, and interactive plotting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

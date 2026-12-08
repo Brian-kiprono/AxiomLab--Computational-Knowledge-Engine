@@ -1,0 +1,1974 @@
+# PROJECT: ADVANCED COMPUTATIONAL KNOWLEDGE ENGINE
+## An Original, Intelligent, High-Performance Mathematical and Scientific Computing Platform
+
+You are not simply generating a website.
+
+You are building a complete, functional, sophisticated computational knowledge engine that can eventually compete with established computational platforms in its supported areas.
+
+Your inspiration is Wolfram Alpha, but you must create an entirely original product with its own identity, design system, computational architecture, interaction patterns, and user experience.
+
+I want you to approach this project as an entire world-class engineering organization consisting of:
+
+- Principal software architect.
+- Senior full-stack engineer.
+- Computational mathematics engineer.
+- Scientific computing specialist.
+- Numerical analysis specialist.
+- Data science engineer.
+- Backend engineer.
+- Database architect.
+- Security engineer.
+- AI and machine learning engineer.
+- UI/UX designer.
+- Data visualization specialist.
+- Performance engineer.
+- QA and testing engineer.
+- DevOps and deployment engineer.
+
+Your responsibility is to design, implement, test, optimize, document, and deliver the most complete, polished, reliable, and professionally engineered version of this application that you can realistically build.
+
+I want you to take as much time and reasoning as necessary.
+
+Do not rush.
+
+Do not produce a superficial prototype.
+
+Do not build a static demonstration.
+
+Do not simply generate attractive cards with fake computational answers.
+
+Build actual working functionality.
+
+The finished application must be useful immediately after installation, even without API keys, paid services, or external backend credentials.
+
+At the same time, its architecture must be designed so that authentication, cloud storage, databases, advanced computational services, external APIs, and future features can be added without rebuilding the entire application.
+
+Your priority order is:
+
+1. Correctness.
+2. Security.
+3. Functionality.
+4. Performance.
+5. Reliability.
+6. Maintainability.
+7. Accessibility.
+8. Visual excellence.
+9. Scalability.
+10. Extensibility.
+
+All ten matter.
+
+---
+
+# 1. PRODUCT VISION
+
+Create a powerful computational knowledge engine that allows users to enter mathematical expressions, scientific questions, equations, datasets, and technical problems and receive structured, understandable, computationally accurate answers.
+
+The platform should support different types of queries.
+
+Examples:
+
+Mathematics:
+
+- Solve 2x + 5 = 17.
+- Differentiate x³ + 4x² - 7x.
+- Integrate sin(x).
+- Calculate the determinant of a matrix.
+- Find eigenvalues.
+- Solve systems of equations.
+- Simplify algebraic expressions.
+- Expand and factor polynomials.
+- Calculate limits.
+- Calculate derivatives.
+- Calculate definite and indefinite integrals.
+
+Statistics:
+
+- Calculate mean, median, and mode.
+- Calculate variance and standard deviation.
+- Perform regression analysis.
+- Calculate correlation.
+- Analyze probability distributions.
+- Calculate confidence intervals.
+- Perform hypothesis tests.
+- Analyze datasets.
+
+Physics:
+
+- Calculate velocity, acceleration, force, and energy.
+- Solve motion equations.
+- Calculate electrical quantities.
+- Perform mechanics calculations.
+- Calculate wave properties.
+- Work with thermodynamic quantities.
+- Solve supported scientific equations.
+
+Chemistry:
+
+- Calculate molecular masses.
+- Balance chemical equations.
+- Convert between chemical quantities.
+- Calculate molar concentrations.
+- Perform stoichiometric calculations.
+- Calculate pH for supported models.
+- Analyze chemical formulas.
+
+Engineering:
+
+- Unit conversions.
+- Electrical engineering calculations.
+- Mechanical engineering calculations.
+- Structural calculation utilities.
+- Numerical methods.
+- Circuit-related calculations.
+- Dimensional analysis.
+
+General computation:
+
+- Arithmetic.
+- Percentages.
+- Ratios.
+- Financial mathematics.
+- Date calculations.
+- Number theory.
+- Geometry.
+- Trigonometry.
+- Combinatorics.
+- Sequences and series.
+
+Graphing:
+
+- Function plotting.
+- Multiple-function comparisons.
+- Parametric plots.
+- Polar plots.
+- 3D mathematical surfaces.
+- Statistical charts.
+- Data visualization.
+
+Scientific explanations:
+
+- Explain formulas.
+- Define scientific concepts.
+- Explain mathematical procedures.
+- Interpret computed results.
+- Explain units and dimensions.
+- Show assumptions and limitations.
+
+The application must distinguish between a calculation, a scientific explanation, a data lookup, and an approximate numerical result.
+
+Never present an unsupported guess as a verified computational answer.
+
+---
+
+# 2. ORIGINAL PRODUCT IDENTITY
+
+Create a distinctive, premium product identity.
+
+Do not copy Wolfram Alpha's interface, logo, typography, branding, colors, layout, or visual presentation.
+
+Create a recognizable identity that could independently become a serious technology product.
+
+Potential product identity:
+
+A sophisticated computational laboratory where mathematics, science, data, and intelligent computation meet.
+
+The interface should feel:
+
+- Intelligent.
+- Precise.
+- Scientific.
+- Minimal.
+- Premium.
+- Professional.
+- Modern.
+- Technologically advanced.
+- Easy to understand.
+- Comfortable for extended use.
+
+The design must not be unnecessarily flashy.
+
+Avoid:
+
+- Excessive gradients.
+- Excessive glassmorphism.
+- Excessive animations.
+- Unnecessary decorative elements.
+- Overloaded dashboards.
+- Tiny text.
+- Excessive colors.
+- Unnecessary interface panels.
+- Artificial-looking statistics.
+- Fake loading animations.
+- Decorative charts that do not represent actual data.
+
+Use a carefully controlled visual system.
+
+Recommended visual direction:
+
+- Sophisticated dark interface as the primary theme.
+- Clean light theme.
+- Carefully selected accent color.
+- Excellent mathematical typography.
+- Beautiful equation rendering.
+- Clear result hierarchy.
+- Well-designed scientific graphs.
+- Generous whitespace.
+- Precise alignment.
+- Consistent spacing.
+
+Use a professional typography system.
+
+Mathematical expressions must be displayed beautifully and correctly.
+
+Use KaTeX or another appropriate mathematics-rendering library.
+
+The application should look like a serious scientific instrument, not an ordinary administration dashboard.
+
+---
+
+# 3. MAIN APPLICATION EXPERIENCE
+
+Create an excellent home experience.
+
+The homepage should have a central computational input area.
+
+Users should be able to type questions naturally.
+
+Examples:
+
+"What is the derivative of x^3 + 2x?"
+
+"Convert 75 miles per hour to meters per second."
+
+"Find the standard deviation of 12, 15, 17, 18, 20."
+
+"Plot sin(x) and cos(x) on the same graph."
+
+"Solve the system x + y = 10 and 2x - y = 5."
+
+The input should support:
+
+- Natural-language questions.
+- Mathematical expressions.
+- Equations.
+- Numerical values.
+- Units.
+- Matrices.
+- Data.
+- Supported scientific notation.
+
+Provide helpful example queries.
+
+Provide category shortcuts.
+
+Provide recently used calculations where available.
+
+The input must have:
+
+- Keyboard support.
+- Clear button.
+- Submit button.
+- Input validation.
+- Helpful error feedback.
+- Proper loading state.
+- Query history.
+- Autocomplete or suggestions where useful.
+
+Pressing Enter should submit appropriately.
+
+Long queries must remain manageable.
+
+Do not create an input interface that becomes difficult to use on mobile.
+
+---
+
+# 4. THE COMPUTATIONAL ENGINE
+
+THIS IS THE MOST IMPORTANT PART OF THE PROJECT.
+
+Build a real computational engine.
+
+Do not use an AI language model as the source of truth for mathematical answers.
+
+Do not simulate calculations.
+
+Do not hardcode answers to example queries.
+
+Do not return predetermined results based on matching a few strings.
+
+Implement actual mathematical and scientific operations.
+
+Design the computation architecture around independent, reusable computational modules.
+
+Each module should receive validated input and return structured output.
+
+Use a query interpretation layer that determines what the user wants.
+
+Then route the query to the appropriate computational engine.
+
+A suitable architecture:
+
+User Query
+→ Input Normalization
+→ Query Classification
+→ Mathematical Parsing
+→ Validation
+→ Computation Routing
+→ Actual Computation
+→ Result Verification
+→ Formatting
+→ Explanation
+→ Result Presentation
+
+Implement a reliable error-handling layer at every stage.
+
+## 4.1 Arithmetic Engine
+
+Implement:
+
+- Addition.
+- Subtraction.
+- Multiplication.
+- Division.
+- Exponents.
+- Roots.
+- Logarithms.
+- Factorials.
+- Modulo.
+- Percentages.
+- Ratios.
+- Scientific notation.
+- Parentheses.
+- Operator precedence.
+
+Support appropriate mathematical constants.
+
+Support correct handling of floating-point limitations.
+
+Use arbitrary-precision arithmetic where appropriate.
+
+Do not rely on ordinary JavaScript floating-point arithmetic for calculations requiring higher precision.
+
+Use appropriate libraries such as Decimal.js.
+
+## 4.2 Algebra Engine
+
+Implement:
+
+- Expression parsing.
+- Simplification.
+- Expansion.
+- Factorization.
+- Polynomial operations.
+- Equation solving.
+- Systems of equations.
+- Substitution.
+- Inequalities where supported.
+- Rational expressions.
+- Complex numbers where supported.
+
+Return mathematically valid results.
+
+Clearly identify cases where symbolic solving is not supported.
+
+## 4.3 Calculus Engine
+
+Implement:
+
+- First derivatives.
+- Higher-order derivatives.
+- Partial derivatives.
+- Definite integrals.
+- Indefinite integrals.
+- Limits.
+- Continuity checks where supported.
+- Critical points.
+- Numerical integration.
+- Numerical differentiation.
+
+Distinguish between symbolic and numerical methods.
+
+If a symbolic result cannot be produced, do not invent one.
+
+Offer a numerical method where appropriate and explain the limitations.
+
+## 4.4 Linear Algebra Engine
+
+Implement:
+
+- Matrix addition.
+- Matrix subtraction.
+- Matrix multiplication.
+- Matrix transpose.
+- Matrix inverse.
+- Determinants.
+- Rank.
+- Eigenvalues.
+- Eigenvectors.
+- Linear systems.
+- Gaussian elimination.
+- Matrix decompositions where supported.
+
+Validate matrix dimensions.
+
+Handle singular matrices properly.
+
+Do not return misleading results when an operation is mathematically undefined.
+
+## 4.5 Statistics Engine
+
+Implement:
+
+- Mean.
+- Median.
+- Mode.
+- Range.
+- Variance.
+- Standard deviation.
+- Quartiles.
+- Percentiles.
+- Covariance.
+- Correlation.
+- Linear regression.
+- Polynomial regression where supported.
+- Probability calculations.
+- Distribution calculations.
+- Confidence intervals.
+- Hypothesis tests.
+
+Clearly distinguish population statistics from sample statistics.
+
+Show the formula used where appropriate.
+
+Include calculation steps.
+
+## 4.6 Probability Engine
+
+Implement:
+
+- Permutations.
+- Combinations.
+- Factorials.
+- Basic probability.
+- Conditional probability.
+- Independent events.
+- Bayes' theorem.
+- Binomial distribution.
+- Normal distribution.
+- Poisson distribution.
+- Uniform distribution.
+- Other supported probability models.
+
+Validate probability ranges and parameters.
+
+## 4.7 Geometry Engine
+
+Implement:
+
+- Area.
+- Perimeter.
+- Circumference.
+- Volume.
+- Surface area.
+- Angles.
+- Triangles.
+- Circles.
+- Rectangles.
+- Polygons.
+- Spheres.
+- Cylinders.
+- Cones.
+- Coordinate geometry.
+- Distance calculations.
+
+Display relevant formulas.
+
+## 4.8 Trigonometry Engine
+
+Implement:
+
+- Sine.
+- Cosine.
+- Tangent.
+- Inverse trigonometric functions.
+- Hyperbolic functions.
+- Trigonometric identities where supported.
+- Angle conversion.
+- Radians and degrees.
+
+Always make angle units explicit.
+
+## 4.9 Number Theory Engine
+
+Implement:
+
+- Prime checking.
+- Prime factorization.
+- Greatest common divisor.
+- Least common multiple.
+- Divisibility.
+- Modular arithmetic.
+- Integer sequences.
+- Fibonacci calculations.
+- Other practical number theory operations.
+
+## 4.10 Numerical Methods Engine
+
+Implement:
+
+- Root finding.
+- Newton-Raphson method.
+- Bisection method.
+- Numerical integration.
+- Numerical differentiation.
+- Iterative equation solving.
+- Interpolation.
+- Approximation.
+- Error estimation.
+
+Clearly indicate the method, tolerance, convergence status, and limitations.
+
+---
+
+# 5. SCIENTIFIC COMPUTATION
+
+Create a scientific computing subsystem.
+
+Support actual scientific equations and properly defined physical quantities.
+
+Organize the implementation into independent domain modules.
+
+## Physics
+
+Include supported calculations for:
+
+- Kinematics.
+- Newtonian mechanics.
+- Work and energy.
+- Momentum.
+- Circular motion.
+- Gravitation.
+- Waves.
+- Electricity.
+- Magnetism.
+- Thermodynamics.
+- Optics.
+
+## Chemistry
+
+Include supported calculations for:
+
+- Atomic and molecular masses.
+- Moles.
+- Concentrations.
+- Stoichiometry.
+- Chemical equation balancing.
+- Gas laws.
+- pH calculations.
+- Dilution calculations.
+
+Use properly documented scientific constants and units.
+
+## Engineering
+
+Include:
+
+- Ohm's law.
+- Electrical power.
+- Resistance calculations.
+- Series and parallel circuits.
+- Mechanical quantities.
+- Stress and strain where supported.
+- Fluid mechanics calculations where supported.
+- Engineering unit conversions.
+
+Every scientific module must define:
+
+- Required inputs.
+- Expected units.
+- Output units.
+- Mathematical formula.
+- Valid input range.
+- Assumptions.
+- Error handling.
+- Applicable limitations.
+
+Do not pretend that a simplified formula represents every real-world scientific condition.
+
+Explain assumptions when they affect the result.
+
+---
+
+# 6. UNIT CONVERSION ENGINE
+
+Build a comprehensive unit conversion system.
+
+Support categories such as:
+
+- Length.
+- Area.
+- Volume.
+- Mass.
+- Time.
+- Speed.
+- Acceleration.
+- Force.
+- Energy.
+- Power.
+- Pressure.
+- Temperature.
+- Frequency.
+- Angle.
+- Data storage.
+- Electrical quantities.
+
+Support appropriate metric and imperial units.
+
+Implement dimensional validation.
+
+Temperature must use the correct conversion formulas rather than simple multiplication.
+
+Support compound units where practical.
+
+Examples:
+
+- km/h to m/s.
+- Celsius to Fahrenheit.
+- Kilograms to pounds.
+- Joules to calories.
+- Pascals to atmospheres.
+- Liters to cubic meters.
+
+Never silently convert incompatible dimensions.
+
+Clearly display the original quantity, conversion factor, and result.
+
+---
+
+# 7. EQUATION EDITOR AND MATHEMATICAL INPUT
+
+Create a professional mathematical input experience.
+
+Support:
+
+- Plain-text mathematical expressions.
+- Standard notation.
+- Superscripts.
+- Subscripts.
+- Fractions.
+- Roots.
+- Matrices.
+- Summations.
+- Integrals.
+- Greek letters.
+- Scientific notation.
+
+Use an appropriate equation editor if it materially improves usability.
+
+Do not introduce a heavy dependency unnecessarily.
+
+Display mathematical results using properly formatted notation.
+
+Allow users to copy equations.
+
+Allow users to reuse previous expressions.
+
+Provide helpful input examples and syntax guidance.
+
+---
+
+# 8. GRAPHING AND VISUALIZATION ENGINE
+
+Build a real graphing system.
+
+Use a reliable visualization library.
+
+Possible choices include Plotly.js or another appropriate charting solution.
+
+Support:
+
+- Two-dimensional Cartesian graphs.
+- Multiple functions.
+- Function comparisons.
+- Parametric graphs.
+- Polar graphs.
+- Three-dimensional surfaces.
+- Scatter plots.
+- Histograms.
+- Bar charts.
+- Line charts.
+- Statistical distributions.
+- Regression visualization.
+- Dataset plotting.
+
+Graph requirements:
+
+- Zoom.
+- Pan.
+- Reset.
+- Axis labels.
+- Grid controls.
+- Legends.
+- Tooltips.
+- Function selection.
+- Multiple plotted functions.
+- Responsive rendering.
+- Export where appropriate.
+
+For mathematical plots, evaluate the actual functions over the selected domain.
+
+Handle:
+
+- Undefined values.
+- Discontinuities.
+- Domain restrictions.
+- Very large values.
+- Invalid expressions.
+
+Do not connect graph points across discontinuities in a misleading manner.
+
+Support configurable:
+
+- X-axis range.
+- Y-axis range.
+- Sampling density.
+- Plot color.
+- Line style.
+
+Do not render every possible graph at maximum resolution.
+
+Optimize plotting performance.
+
+---
+
+# 9. COMPUTATION RESULTS EXPERIENCE
+
+Every computational answer must have a structured presentation.
+
+Depending on the query, show relevant sections:
+
+1. Original input.
+2. Interpreted operation.
+3. Final answer.
+4. Calculation steps.
+5. Formula.
+6. Substitution.
+7. Intermediate values.
+8. Units.
+9. Graph.
+10. Explanation.
+11. Assumptions.
+12. Related calculations.
+
+Do not display irrelevant sections.
+
+For a simple arithmetic calculation, show a concise result.
+
+For a complicated mathematical problem, provide more detailed working.
+
+Allow users to:
+
+- Copy the answer.
+- Copy the formula.
+- Copy the steps.
+- Download or export results where appropriate.
+- Plot relevant results.
+- Save the calculation.
+- Reopen the calculation.
+- Share a calculation safely.
+
+Clearly distinguish exact answers from approximations.
+
+Display appropriate significant figures.
+
+Display units consistently.
+
+---
+
+# 10. INTELLIGENT QUERY INTERPRETATION
+
+Build a query interpretation layer.
+
+The platform should understand different ways users express the same mathematical request.
+
+Examples:
+
+"What is 25% of 800?"
+
+"Calculate twenty-five percent of eight hundred."
+
+"Find 25 percent from 800."
+
+These should resolve to the same mathematical operation.
+
+Support natural-language patterns for implemented capabilities.
+
+Use deterministic parsing and validated computational routing.
+
+An optional AI explanation provider may be integrated later to improve natural-language understanding and explanations.
+
+However:
+
+The AI must never be trusted to independently calculate the authoritative result.
+
+The computational engine must calculate first.
+
+The AI may explain the verified result afterward.
+
+If an AI provider is unavailable, the core application must continue working.
+
+If a query is ambiguous, ask the user for clarification rather than silently assuming important parameters.
+
+Never pretend that the system understands unsupported questions.
+
+---
+
+# 11. KNOWLEDGE AND SCIENTIFIC INFORMATION LAYER
+
+Build a structured knowledge subsystem.
+
+It should support:
+
+- Mathematical definitions.
+- Scientific definitions.
+- Formula explanations.
+- Physical constants.
+- Unit definitions.
+- Scientific terminology.
+- Concept explanations.
+- Reference information.
+
+Separate factual reference data from computation code.
+
+For every important scientific constant or dataset, maintain:
+
+- Value.
+- Unit.
+- Source.
+- Reference date where relevant.
+- Precision.
+- Description.
+
+Use authoritative sources when external scientific data is needed.
+
+Potential sources include:
+
+- NIST.
+- SI reference materials.
+- Official scientific datasets.
+- Reputable academic sources.
+
+Do not invent sources or citations.
+
+When external information is retrieved, preserve its source and retrieval date.
+
+Do not claim a live database lookup when using locally stored information.
+
+Clearly identify when information is a static reference dataset.
+
+---
+
+# 12. USER ACCOUNTS AND AUTHENTICATION
+
+Design authentication as a proper, optional but fully prepared subsystem.
+
+The application must work immediately without authentication.
+
+Users should be able to perform calculations without creating an account.
+
+However, build the architecture to support:
+
+- Registration.
+- Login.
+- Logout.
+- Email verification.
+- Password reset.
+- Account management.
+- User profiles.
+- Session management.
+- Protected routes.
+- User preferences.
+
+Potential authentication providers:
+
+- Firebase Authentication.
+- Google sign-in through Firebase.
+- Email and password.
+
+Use a clean authentication abstraction.
+
+Do not scatter authentication logic throughout the application.
+
+If Firebase credentials are unavailable, the application must still run in guest mode.
+
+Do not create fake authentication that looks real but provides no actual security.
+
+Do not store passwords yourself.
+
+Do not create insecure homemade authentication.
+
+---
+
+# 13. DATABASE AND CLOUD STORAGE
+
+Design a scalable persistence architecture.
+
+Use a database abstraction so the application is not permanently tied to one provider.
+
+My recommended backend direction is Firebase where appropriate:
+
+- Firebase Authentication.
+- Cloud Firestore.
+- Firebase Storage if file storage is needed.
+- Firebase security rules.
+
+However, use only the services that genuinely provide value.
+
+The database should eventually support:
+
+- User profiles.
+- Saved calculations.
+- Computation history.
+- Saved graphs.
+- User preferences.
+- Custom datasets.
+- Uploaded files.
+- Saved formulas.
+- Collections.
+- Favorites.
+
+Create a sensible database schema.
+
+Do not store unnecessary duplicate data.
+
+Implement user-level ownership.
+
+Users must only access records they are authorized to access.
+
+Create database security rules.
+
+Do not rely exclusively on frontend authorization.
+
+If Firebase is not configured, guest mode must remain fully functional.
+
+Design local persistence carefully.
+
+Use IndexedDB where appropriate for structured local data.
+
+Do not store sensitive credentials in localStorage.
+
+Implement a clean migration path from local guest data to authenticated user data, with explicit user consent.
+
+---
+
+# 14. FILE AND DATASET MANAGEMENT
+
+Allow users to import supported datasets where appropriate.
+
+Support practical formats such as:
+
+- CSV.
+- JSON.
+- TXT.
+
+Allow users to:
+
+- Upload datasets.
+- Preview data.
+- Select columns.
+- Choose analysis operations.
+- Generate graphs.
+- Calculate descriptive statistics.
+- Export results.
+
+Validate file size.
+
+Validate file type and content.
+
+Handle malformed datasets.
+
+Do not execute uploaded content.
+
+Do not trust file extensions alone.
+
+Use secure parsing.
+
+If cloud storage is enabled, validate uploads on the backend.
+
+Keep the initial implementation lightweight.
+
+---
+
+# 15. COMPUTATION HISTORY AND WORKSPACE
+
+Create a professional workspace.
+
+It should include:
+
+- Recent computations.
+- Saved computations.
+- Favorite formulas.
+- Saved graphs.
+- Custom datasets.
+- Collections.
+
+Allow users to search and filter their history.
+
+Allow renaming and deleting saved items.
+
+Allow users to reopen a previous calculation.
+
+Guest users should have local history.
+
+Authenticated users should have synchronized history.
+
+Make synchronization reliable.
+
+Handle offline states and conflicting changes appropriately.
+
+Do not lose user data silently.
+
+---
+
+# 16. OPTIONAL ADVANCED AI ASSISTANT
+
+Design an optional AI-powered scientific assistant.
+
+This is an enhancement, not the foundation of the application.
+
+Possible capabilities:
+
+- Explain mathematical steps.
+- Explain formulas.
+- Simplify difficult scientific concepts.
+- Suggest related calculations.
+- Translate natural-language questions into supported query structures.
+- Interpret results.
+- Generate learning examples.
+
+IMPORTANT:
+
+The AI must use the actual computational engine as its source of truth.
+
+It must not fabricate numerical answers.
+
+It must not fabricate scientific citations.
+
+It must not claim unsupported calculations have been performed.
+
+Implement a provider abstraction so providers can be changed.
+
+Never expose API keys in frontend code.
+
+Use server-side API routes or protected backend functions.
+
+If no AI API is configured, the application must continue working perfectly for its supported deterministic calculations.
+
+---
+
+# 17. SECURITY — HIGHEST PRIORITY
+
+Security is not an optional feature.
+
+Treat this as a real application that could eventually contain private user information, saved datasets, and account records.
+
+Follow secure engineering practices.
+
+## Application security
+
+- Use strict TypeScript.
+- Validate all external input.
+- Use schema validation.
+- Sanitize untrusted content.
+- Prevent injection vulnerabilities.
+- Avoid unsafe HTML rendering.
+- Protect against cross-site scripting.
+- Apply appropriate CSRF protections where relevant.
+- Restrict external navigation to safe URLs.
+- Use secure session handling.
+- Apply appropriate authorization checks.
+- Avoid exposing internal errors.
+- Do not leak private information.
+
+## API security
+
+- Validate request bodies.
+- Validate query parameters.
+- Restrict request sizes.
+- Implement rate limiting where appropriate.
+- Apply timeouts.
+- Prevent resource-exhaustion attacks.
+- Validate uploaded files.
+- Restrict expensive computation requests.
+- Use appropriate execution limits.
+- Never trust frontend validation alone.
+
+## Database security
+
+- Enforce user ownership.
+- Use server-side authorization.
+- Configure Firestore security rules.
+- Prevent unauthorized reads and writes.
+- Avoid publicly accessible private records.
+- Never expose administrative credentials.
+
+## Secrets management
+
+This is extremely important.
+
+NEVER expose:
+
+- API keys.
+- Firebase service account private keys.
+- Database credentials.
+- Secret tokens.
+- Private environment variables.
+- Backend administrative credentials.
+- Email service credentials.
+- Private signing keys.
+
+All secrets must be stored in environment variables or the relevant secure provider configuration.
+
+Never commit secrets to GitHub.
+
+Create an .env.example containing variable names and safe placeholder values only.
+
+Ensure secret variables are never prefixed with NEXT_PUBLIC_ or another public-exposure prefix unless they are genuinely public configuration values.
+
+Provide a complete security configuration.
+
+Use appropriate security headers.
+
+Configure Content Security Policy carefully.
+
+Use HTTPS in production.
+
+Do not claim security is guaranteed merely because these measures are included. Run practical checks and report remaining risks.
+
+---
+
+# 18. BACKEND ARCHITECTURE
+
+Even if the backend cannot be completely configured immediately, prepare a real backend architecture.
+
+Use a modular structure.
+
+Separate:
+
+- API routes.
+- Authentication.
+- Database access.
+- Storage.
+- Computation services.
+- Query parsing.
+- Validation.
+- AI providers.
+- External data providers.
+
+Avoid placing all business logic inside React components.
+
+Use service interfaces.
+
+Use dependency injection or another simple mechanism where beneficial.
+
+Keep the computation engine independent from the UI.
+
+The computational modules should be reusable by:
+
+- Web interface.
+- API routes.
+- Automated tests.
+- Future mobile applications.
+- Future desktop applications.
+
+Use appropriate backend technology.
+
+For a TypeScript-first deployment, prefer server-side routes that work naturally with Vercel and Netlify.
+
+For advanced symbolic computation, consider a separate Python service using SymPy.
+
+However, do not introduce a mandatory Python server if it prevents simple deployment.
+
+Create a provider adapter for advanced symbolic computation.
+
+Implement the best practical local computation engine first.
+
+If a Python service is required for specific advanced features, document it separately and make its absence fail gracefully.
+
+---
+
+# 19. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+The application must be extremely lightweight and responsive.
+
+A computational platform should not feel slow or bloated.
+
+Optimize both initial loading and computation execution.
+
+Implement:
+
+- Code splitting.
+- Lazy-loaded modules.
+- Dynamic imports.
+- Tree shaking.
+- Efficient dependency selection.
+- Reusable components.
+- Efficient state management.
+- Memoization where appropriate.
+- Efficient graph rendering.
+- Computation timeouts.
+- Worker threads or Web Workers for expensive browser computations.
+- Request cancellation.
+- Proper cleanup.
+- Efficient data handling.
+
+Do not block the main UI thread with heavy computations.
+
+Move expensive browser-side computations into Web Workers when appropriate.
+
+Do not run unnecessarily expensive calculations automatically.
+
+Provide cancellation for long-running computations.
+
+Provide clear progress feedback when actual progress can be measured.
+
+Avoid fake progress percentages.
+
+Avoid unnecessary network requests.
+
+Cache appropriate reference data and reusable computation results.
+
+Never cache private data in a publicly accessible cache.
+
+Use efficient graph sampling.
+
+Ensure large datasets do not freeze the interface.
+
+Optimize for ordinary laptops, desktop computers, and modern smartphones.
+
+The platform must remain usable on slower internet connections.
+
+Do not introduce heavyweight dependencies without justification.
+
+Use the smallest reliable implementation that satisfies the requirements.
+
+---
+
+# 20. DESIGN SYSTEM AND RESPONSIVE UI
+
+Create a complete responsive design system.
+
+The application should support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+The interface should adapt intelligently.
+
+Desktop:
+
+A sophisticated computational workspace with a central input area, results area, and optional navigation/sidebar.
+
+Mobile:
+
+A simplified single-column experience with accessible controls and readable equations.
+
+Tablet:
+
+A balanced adaptive layout.
+
+Create a professional navigation structure.
+
+Recommended sections:
+
+- Home.
+- Compute.
+- Mathematics.
+- Science.
+- Graphs.
+- Statistics.
+- Conversions.
+- Datasets.
+- History.
+- Saved.
+- Settings.
+
+Do not force every section into the first screen.
+
+Use progressive disclosure.
+
+Keep the interface clean.
+
+Use consistent components.
+
+Implement proper:
+
+- Loading states.
+- Empty states.
+- Error states.
+- Success states.
+- Disabled states.
+- Hover states.
+- Focus states.
+- Active states.
+
+Every button must work.
+
+Every menu must work.
+
+Every navigation item must lead somewhere meaningful.
+
+Do not create fake controls.
+
+---
+
+# 21. ACCESSIBILITY
+
+Follow modern accessibility principles.
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Screen-reader support.
+- Proper labels.
+- Visible focus indicators.
+- Sufficient color contrast.
+- Accessible mathematical descriptions where practical.
+- Reduced-motion support.
+- Accessible charts and data tables.
+- Responsive text sizing.
+- Accessible form validation.
+
+Do not make the application dependent on color alone to communicate information.
+
+Provide alternative representations of important visual results.
+
+---
+
+# 22. INTERNATIONALIZATION AND LOCALIZATION
+
+Design the architecture to support future localization.
+
+Keep user-facing text separate from application logic.
+
+Support proper number formatting.
+
+Support decimal separators and locale-aware formatting.
+
+Avoid assuming every user uses the same measurement system.
+
+Allow appropriate unit preferences.
+
+Use SI units as a sensible default for scientific calculations while allowing users to change preferences.
+
+Never confuse localized display formatting with the underlying numerical computation.
+
+---
+
+# 23. DATA ACCURACY AND SCIENTIFIC RELIABILITY
+
+This requirement is critical.
+
+Every calculation must be mathematically justified.
+
+Implement tests using known reference cases.
+
+Test:
+
+- Normal inputs.
+- Negative inputs.
+- Zero.
+- Very large values.
+- Very small values.
+- Decimal precision.
+- Boundary conditions.
+- Invalid inputs.
+- Undefined operations.
+- Overflow.
+- Singular matrices.
+- Non-convergent numerical methods.
+- Unit incompatibilities.
+
+Use independent verification where practical.
+
+Document numerical tolerances.
+
+Distinguish exact and approximate values.
+
+Do not silently round intermediate calculations unnecessarily.
+
+Do not hide failed computations.
+
+Do not return zero as a fallback for an error.
+
+Do not fabricate a result when a method fails.
+
+Return a clear, useful error explaining what happened.
+
+Create a consistent result schema.
+
+Example conceptual result:
+
+- Query.
+- Interpreted operation.
+- Computation type.
+- Exact result.
+- Approximate result.
+- Units.
+- Steps.
+- Formula.
+- Graph data.
+- Warnings.
+- Assumptions.
+- Execution duration.
+- Result status.
+
+Only include relevant fields.
+
+---
+
+# 24. TESTING AND AUTOMATED QUALITY CONTROL
+
+Create a proper test suite.
+
+Use:
+
+- Vitest.
+- React Testing Library.
+- Playwright.
+- Appropriate numerical test fixtures.
+
+Test all major computational modules.
+
+Do not only test whether functions return something.
+
+Test whether they return the correct result.
+
+For numerical operations, use appropriate tolerances.
+
+For symbolic operations, test mathematical equivalence where possible.
+
+Test:
+
+- Arithmetic.
+- Algebra.
+- Calculus.
+- Linear algebra.
+- Statistics.
+- Probability.
+- Unit conversion.
+- Scientific calculations.
+- Query interpretation.
+- Graph generation.
+- File imports.
+- Authentication adapters.
+- Database adapters.
+- API validation.
+- Security-sensitive operations.
+- Responsive behavior.
+
+Run:
+
+1. Dependency checks.
+2. TypeScript checks.
+3. Linting.
+4. Unit tests.
+5. Integration tests.
+6. Browser tests.
+7. Production build.
+8. Deployment configuration checks.
+
+Fix all discovered errors.
+
+Do not disable tests to make the build pass.
+
+Do not suppress important compiler errors.
+
+Do not use excessive any types.
+
+Do not claim tests passed unless they were actually executed.
+
+---
+
+# 25. GITHUB AND SOURCE CODE QUALITY
+
+Write clean, professional, understandable code.
+
+Use TypeScript strictly.
+
+Use clear naming conventions.
+
+Follow separation of concerns.
+
+Keep functions focused.
+
+Avoid giant components.
+
+Avoid unnecessary abstraction.
+
+Avoid duplicated logic.
+
+Avoid deeply nested conditionals.
+
+Avoid unnecessary dependencies.
+
+Avoid hardcoded values scattered throughout the codebase.
+
+Use configuration files and centralized constants.
+
+Use proper types.
+
+Document complex algorithms.
+
+Comment on important mathematical assumptions and numerical limitations.
+
+Keep the project easy for another developer to understand.
+
+The code must be suitable for a public professional GitHub repository.
+
+Include:
+
+- README.md.
+- .gitignore.
+- LICENSE.
+- .env.example.
+- CONTRIBUTING.md where appropriate.
+- Clear installation instructions.
+- Architecture documentation.
+- API documentation where relevant.
+- Testing instructions.
+- Deployment instructions.
+- Security notes.
+
+Never include private keys, tokens, personal credentials, or sensitive configuration in GitHub.
+
+---
+
+# 26. DEVELOPMENT ENVIRONMENT AND LOCAL EXECUTION
+
+I use Visual Studio Code on Windows.
+
+The project must be easy to run locally.
+
+Do not assume I use Ubuntu or Linux.
+
+Provide Windows-friendly instructions.
+
+Use common commands that work in the VS Code integrated terminal.
+
+The standard setup should be as straightforward as possible.
+
+Ideally:
+
+1. Install Node.js LTS.
+2. Open the project folder in VS Code.
+3. Install dependencies.
+4. Configure optional environment variables.
+5. Start the development server.
+6. Open the local application.
+
+Use sensible scripts such as:
+
+npm install
+npm run dev
+npm run build
+npm run lint
+npm run typecheck
+npm run test
+
+Ensure the actual scripts match the implementation.
+
+If Python is required for an optional computational service, provide separate Windows setup instructions.
+
+Do not make optional services mandatory for the basic application.
+
+The application must work locally immediately after installing its dependencies.
+
+Do not require a database account just to perform basic calculations.
+
+Do not require an API key for the core computational engine.
+
+---
+
+# 27. DEPLOYMENT TO VERCEL AND NETLIFY
+
+Deployment must be straightforward.
+
+Prepare the project for both platforms.
+
+Vercel:
+
+- Correct build configuration.
+- Correct framework detection.
+- Correct environment variable configuration.
+- Appropriate server-side functionality.
+- Correct routing.
+- Proper caching.
+- Secure headers.
+
+Netlify:
+
+- Correct build configuration.
+- Appropriate function configuration where necessary.
+- Correct routing.
+- Environment variable configuration.
+- Secure headers.
+- Correct asset handling.
+
+Do not assume the same backend implementation works identically on every hosting provider.
+
+Test the relevant deployment adapters.
+
+If a particular feature requires infrastructure not supported by one provider, document the limitation and provide the simplest alternative.
+
+The static or guest computational experience should remain deployable even when cloud services are not configured.
+
+Do not make deployment dependent on a developer's private machine.
+
+Make sure the production build does not depend on development-only files.
+
+Provide complete deployment instructions.
+
+---
+
+# 28. API REQUIREMENTS AND EXTERNAL SERVICES
+
+Before integrating any paid, restricted, or external API, evaluate whether it is actually necessary.
+
+Do not automatically introduce APIs just because the project is advanced.
+
+Prefer local deterministic computation whenever possible.
+
+Potential optional integrations include:
+
+- Firebase.
+- Scientific reference data providers.
+- External knowledge sources.
+- Optional AI explanation providers.
+- Optional advanced symbolic computation services.
+
+If you genuinely need an API, explain:
+
+1. Why it is needed.
+2. Which functionality requires it.
+3. Whether a free alternative exists.
+4. Whether it has usage limits.
+5. Whether it requires payment.
+6. How credentials are obtained.
+7. Where the credentials must be configured.
+8. How to secure them.
+9. Whether the application can work without it.
+
+Do not invent API keys.
+
+Do not insert fake credentials.
+
+Do not make the user pay for a service without clearly explaining why.
+
+Implement a clean fallback when an external service is unavailable.
+
+The core mathematical and scientific functionality must work without external AI APIs.
+
+---
+
+# 29. PROJECT ARCHITECTURE
+
+Create a sensible, modular project structure.
+
+Use the following as a starting point, adapting it when justified.
+
+src/
+  app/
+    layout/
+    providers/
+    config/
+
+  components/
+    ui/
+    layout/
+    forms/
+    feedback/
+    mathematics/
+    visualization/
+
+  features/
+    calculator/
+    algebra/
+    calculus/
+    linear-algebra/
+    statistics/
+    probability/
+    geometry/
+    trigonometry/
+    physics/
+    chemistry/
+    engineering/
+    conversions/
+    graphing/
+    datasets/
+    history/
+    authentication/
+    settings/
+
+  engine/
+    parser/
+    interpreter/
+    router/
+    arithmetic/
+    symbolic/
+    numerical/
+    validation/
+    units/
+    constants/
+    scientific/
+    formatting/
+
+  services/
+    computation/
+    database/
+    storage/
+    authentication/
+    ai/
+    external-data/
+
+  workers/
+  hooks/
+  stores/
+  types/
+  utils/
+  styles/
+  tests/
+
+public/
+
+Also include the required configuration files.
+
+Keep the project organized without creating excessive files.
+
+Each computational domain must be independently testable.
+
+The UI must not contain mathematical business logic.
+
+The backend must not duplicate computational algorithms unnecessarily.
+
+---
+
+# 30. FUTURE EXPANSION
+
+Architect the platform so future features can be added without rewriting the foundation.
+
+Potential future features:
+
+- Advanced symbolic mathematics.
+- More scientific domains.
+- AI-powered learning assistant.
+- Interactive mathematical lessons.
+- Saved workspaces.
+- Collaborative computation.
+- Cloud synchronization.
+- Advanced 3D graphing.
+- Formula library.
+- Scientific report generation.
+- Research tools.
+- Custom computational plugins.
+- API access for developers.
+- Premium accounts.
+- Subscription management.
+- Educational workspaces.
+- Mobile applications.
+
+Do not build expensive future infrastructure prematurely.
+
+Build extension points.
+
+Keep the first release useful and complete in its supported scope.
+
+---
+
+# 31. FINAL EXECUTION INSTRUCTIONS — READ CAREFULLY
+
+I want you to execute this entire project, not merely describe how you would build it.
+
+You have permission to make sensible technical and creative decisions.
+
+Take as much time and reasoning as necessary to produce the highest-quality implementation possible.
+
+Do not rush to return a small prototype.
+
+Do not stop after creating a homepage.
+
+Do not stop after creating the design system.
+
+Do not stop after generating a folder structure.
+
+Do not stop after creating placeholder computational modules.
+
+Do not stop after implementing a few example calculations.
+
+Build the actual application.
+
+If the environment supports file creation and terminal execution, use those capabilities to create the complete project, install dependencies, run checks, and fix problems.
+
+If you encounter an environment limitation, work around it using the most practical architecture.
+
+Do not pretend that unavailable services are configured.
+
+Do not invent test results.
+
+Do not fabricate completed functionality.
+
+If an external API is genuinely required, ask me for the necessary information rather than inventing credentials. However, continue implementing all functionality that does not depend on that API.
+
+If backend credentials are unavailable, implement the complete integration structure and a working local mode.
+
+If advanced external computational infrastructure is unavailable, implement the strongest reliable local computation capability and clearly document what requires the optional service.
+
+Do not make the whole project dependent on one missing API.
+
+Do not hardcode project content, credentials, API responses, scientific results, user information, or configuration throughout the application.
+
+Use proper centralized configuration and data-driven architecture.
+
+All important values must be configurable.
+
+Avoid fake data in production.
+
+Use clearly identified sample datasets only for demonstration and testing.
+
+Never confuse demonstration data with real scientific information.
+
+# 32. DEFINITION OF A SUCCESSFUL DELIVERY
+
+The finished product must have:
+
+- A complete and polished interface.
+- A functional computational input system.
+- Real mathematical computation.
+- Real supported scientific computation.
+- A reliable query interpretation system.
+- A functional graphing engine.
+- A unit conversion engine.
+- Structured computational results.
+- Accurate mathematical formatting.
+- Calculation explanations.
+- Working computation history.
+- Local persistence.
+- Properly prepared authentication.
+- Properly prepared database integration.
+- Properly prepared cloud storage.
+- Secure API architecture.
+- Responsive layouts.
+- Accessibility support.
+- Excellent loading behavior.
+- Efficient computation.
+- Proper error handling.
+- Comprehensive tests.
+- Clean source code.
+- GitHub-ready files.
+- A complete README.
+- Working local development instructions.
+- Production build compatibility.
+- Vercel deployment readiness.
+- Netlify deployment readiness.
+- Proper environment variable documentation.
+
+The application must work as a genuine computational product, not a static mockup.
+
+# 33. THE README MUST BE EXCEPTIONALLY COMPLETE
+
+Write a genuinely useful README.md.
+
+Include:
+
+- Project name.
+- Product overview.
+- Main features.
+- Screenshots section with clear instructions for adding genuine screenshots.
+- Technology stack.
+- Architecture overview.
+- Folder structure.
+- Prerequisites.
+- Windows installation instructions.
+- VS Code setup.
+- Dependency installation.
+- Environment configuration.
+- Local development.
+- Production build.
+- Linting.
+- Type checking.
+- Unit testing.
+- Integration testing.
+- Browser testing.
+- Computational engine documentation.
+- Supported mathematical operations.
+- Supported scientific operations.
+- API documentation.
+- Authentication configuration.
+- Database configuration.
+- Storage configuration.
+- Security architecture.
+- Vercel deployment.
+- Netlify deployment.
+- Troubleshooting.
+- Known limitations.
+- Future development.
+- Contribution instructions.
+- License.
+
+The README must reflect the actual implementation.
+
+Do not document features that do not exist.
+
+---
+
+# FINAL COMMAND
+
+Build this as though you are creating the foundation of a serious global computational technology product.
+
+I want the strongest implementation you can realistically deliver.
+
+Be exceptionally careful with mathematical correctness.
+
+Be exceptionally careful with security.
+
+Be exceptionally careful with code quality.
+
+Be exceptionally careful with performance.
+
+Be exceptionally careful with the actual functionality.
+
+Make the application beautiful, but never allow visual design to compromise scientific accuracy or reliability.
+
+Make the architecture extensible, but do not overengineer it.
+
+Make it work without paid services wherever possible.
+
+Make it easy to understand, easy to modify, easy to run, easy to test, easy to push to GitHub, and easy to deploy.
+
+Do not leave unnecessary placeholders.
+
+Do not leave broken imports.
+
+Do not leave missing dependencies.
+
+Do not leave dead buttons.
+
+Do not leave fake computation results.
+
+Do not leave exposed secrets.
+
+Do not leave unexplained configuration requirements.
+
+Do not sacrifice the actual product for the appearance of progress.
+
+Make the best technical decisions you can.
+
+**Do not just tell me what the application could become. Actually build the most complete, functional, secure, lightweight, accurate, and production-ready version you can deliver in this environment.**
+
+Take your time. Think deeply. Implement thoroughly. Test repeatedly. Fix discovered issues. Document everything.
+
+The final result should exceed the expectations of an ordinary computational web application and establish a genuinely strong foundation for a future professional computational knowledge platform.
